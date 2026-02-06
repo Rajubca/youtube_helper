@@ -1,0 +1,12 @@
+django>=4.2
+djangorestframework
+django-cors-headers
+google-api-python-client
+redis
+django-allauth
+requests
+django-environ
+gunicorn
+psycopg2-binary
+django-redis
+PyJWT

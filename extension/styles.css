@@ -1,0 +1,49 @@
+#vidiq-clone-overlay {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    z-index: 9999;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    padding: 16px;
+    font-family: Roboto, Arial, sans-serif;
+    border: 1px solid #333;
+}
+
+.vidiq-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #444;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.vidiq-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #ff0000;
+}
+
+#vidiq-close {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 13px;
+}
